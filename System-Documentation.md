@@ -26,6 +26,7 @@ We use [LokiJS](https://github.com/techfort/LokiJS) as the in-memory datastore a
 
 ## Overall Architecture
 This version of documentation only explains `core` package as everything else is trivial as of now.<br>
+![prot drawio](https://github.com/unproducts/protowallet/assets/39585600/d7a1f928-6eba-4e9b-9a0a-e1f2bdefcce5)
 #### Feeds
 Internally, it all starts with `Feeds`. Feeds are raw references to underlying [Collection](https://techfort.github.io/LokiJS/Collection.html) object of corresponding entity. It can be used to directly manipulate documents inside of collection.
 #### Repositories
